@@ -1,0 +1,16 @@
+.github/workflows/ci.yml
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v3
+      - run: echo "Текшерилди"
+      - run: echo "Build болду"
+      - run: echo "Deploy болду"
